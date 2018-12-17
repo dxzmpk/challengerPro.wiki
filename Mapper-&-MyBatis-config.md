@@ -1,0 +1,1 @@
+MyBatis Mapper.xml文件应该注册在myBatis的配置文件中，这样在之后使用Resources进行mapper方法扫描时才能扫描到，否则报错。
